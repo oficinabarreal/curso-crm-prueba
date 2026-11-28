@@ -17,7 +17,7 @@ Archivos: 792 (sin .git)
    → ACCIÓN: Eliminar este archivo del repo público. Mover a .gitignore.
 
 2. **team/chats/** — Contiene archivos .vcf y .txt con datos personales
-   de contactos reales (el Contacto, un contacto, el Contacto, etc.)
+   de contactos reales (nombres y teléfonos de terceros)
    
    → ACCIÓN: Eliminar del repo público.
 
